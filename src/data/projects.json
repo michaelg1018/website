@@ -1,0 +1,52 @@
+[
+  {
+    "id": "macrobites",
+    "name": "MacroBites",
+    "status": "shipped",
+    "period": "Summer 2026",
+    "summary": "Nutrition tracking web app with a RESTful API, pagination, sorting and filtering, and live GitLab stats on the About page.",
+    "repo": "https://gitlab.com/swe26/cs373-idb",
+    "stack": ["Python", "Flask", "PostgreSQL", "SQLAlchemy", "GitLab CI"]
+  },
+  {
+    "id": "jenga",
+    "name": "Jenga: Party Edition",
+    "status": "shipped",
+    "period": "Summer 2026",
+    "summary": "iOS multiplayer fun mobile app that utilizes Swift, SwiftUI, and Apple frameworks to allows users to play Jenga with their phones.",
+    "repo": "https://github.com/michaelg1018/jengaPartyEdition",
+    "stack": ["Swift", "SwiftUI"]
+  },
+  {
+    "id": "milk-yield",
+    "name": "Milk-Yield Prediction",
+    "status": "shipped",
+    "period": "Fall 2025",
+    "summary": "End-to-end ML pipeline on 250,000 cattle records: target encoding for farm IDs and a stacked gradient boosting ensemble with a RidgeCV meta-learner.",
+    "stack": ["Python", "scikit-learn", "pandas", "NumPy"]
+  },
+  {
+    "id": "pintos",
+    "name": "PintOS",
+    "status": "shipped",
+    "period": "Fall 2025",
+    "summary": "Extended a teaching OS with priority scheduling and donation, demand paging, mmap, and a file system with buffer caching and subdirectories.",
+    "stack": ["C"]
+  },
+  {
+    "id": "cpu-pipeline",
+    "name": "CPU Pipeline",
+    "status": "shipped",
+    "period": "Spring 2025",
+    "summary": "Full 5-stage processor pipeline simulator, including data hazard handling and control flow.",
+    "stack": ["C"]
+  },
+  {
+    "id": "this-site",
+    "name": "This Site",
+    "status": "in-progress",
+    "period": "Now",
+    "summary": "The dashboard you are looking at, with live data from Last.fm.",
+    "stack": ["React", "TypeScript", "Vite", "Vercel"]
+  }
+]
